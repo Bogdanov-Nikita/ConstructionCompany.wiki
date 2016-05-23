@@ -203,7 +203,9 @@ DatabaseManager.
 
 -   EstimateWorks - информация о списке работ для смет.
 
--   Manager - инофрмация о менеджерах.[ManagerMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/ManagerMapper.java)
+-   Order - информация о заказе.[OrderMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/OrderMapper.java)
+
+-   Manager - информация о менеджерах.[ManagerMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/ManagerMapper.java)
 
 -   Master - информация о прорабах.[MasterMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/MasterMapper.java)
 
