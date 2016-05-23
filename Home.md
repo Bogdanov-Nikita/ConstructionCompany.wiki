@@ -116,17 +116,17 @@
 Use - case диаграмма
 --------------------
 
-![](..tree/master/images/uml_use_case.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/uml_use_case.png)
 
 Статическая модель предметной области (uml диаграмма классов)
 -------------------------------------------------------------
 
-![](..tree/master/images/uml_class_diagram.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/uml_class_diagram.png)
 
 Диаграмма последовательностей
 -----------------------------
 
-![](..tree/master/images/getimage.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/getimage.png)
 
 Слой бизнес-логики
 ------------------
@@ -135,7 +135,7 @@ Use - case диаграмма
 Модель предметной области(Domain Model). Классы бизнес логики
 соответствуют uml диаграмме (рис.2).
 
-![](..tree/master/images/bisnesslogic.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/bisnesslogic.png)
 
 \
 **Сущности объекты с которыми работают роли:**
@@ -166,7 +166,7 @@ Use - case диаграмма
 
 **покрытие unit-тестирования (JUnit) бизнес логики:**
 
-![](..tree/master/images/busnesslogicJUintTest.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/busnesslogicJUintTest.png)
 
 Слой источников данных
 ----------------------
@@ -183,7 +183,7 @@ DatabaseManager.
 некоторые используют внутри Mapper’ы если объекты составные.\
 В качестве хранилища данных выбрана СУБД Firebird.
 
-![](..tree/master/images/databaseMapper.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/databaseMapper.png)
 
 **Представление таблиц данных в БД.**\
 Таблицы:
@@ -194,20 +194,20 @@ DatabaseManager.
 
 -   Resource - информация о ресурсе.
 
--   Work - информация о работе.
+-   Work - информация о работе.[WorkMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/WorkMapper.java)
 
 -   WorksAndResource - информация о ресурсах и их количестве нужном
     для работы.
 
--   Estimate - информация о списке смет для заказов.
+-   Estimate - информация о списке смет для заказов.[EstimateMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/EstimateMapper.java)
 
 -   EstimateWorks - информация о списке работ для смет.
 
--   Manager - инофрмация о менеджерах.
+-   Manager - инофрмация о менеджерах.[ManagerMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/ManagerMapper.java)
 
--   Master - информация о прорабах.
+-   Master - информация о прорабах.[MasterMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/MasterMapper.java)
 
--   Client - информация о заказчиках.
+-   Client - информация о заказчиках.[Client Mapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/Client Mapper.java)
 
 Дополнительно созданы View для упрощения запросов к данным сущностей
 бизнес логики распределённым между несколькими таблицами (склады,
