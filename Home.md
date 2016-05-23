@@ -140,9 +140,9 @@ Use - case диаграмма
 \
 **Сущности объекты с которыми работают роли:**
 
--   [Order](src/businesslogic/Order.java) - Заказ
+-   [Order](../src/businesslogic/Order.java) - Заказ
 
--   [Estimate](src/businesslogic/Estimate.java) - Смета в заказе
+-   [Estimate](../src/businesslogic/Estimate.java) - Смета в заказе
 
 -   Storage - Склад содержащий список с ресурсами.
 
