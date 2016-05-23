@@ -140,25 +140,25 @@ Use - case диаграмма
 \
 **Сущности объекты с которыми работают роли:**
 
--   [Order](..tree/master/src/businesslogic/Order.java) - Заказ
+-   [Order](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Order.java) - Заказ
 
--   [Estimate](../src/businesslogic/Estimate.java) - Смета в заказе
+-   [Estimate](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Estimate.java) - Смета в заказе
 
--   [Storage](..tree/master/src/businesslogic/Storage.java) - Склад содержащий список с ресурсами.
+-   [Storage](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Storage.java) - Склад содержащий список с ресурсами.
 
--   [Work](..tree/master/src/businesslogic/Work.java) - Работы содержащие список ресурсов
+-   [Work](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Work.java) - Работы содержащие список ресурсов
 
--   [Resource](..tree/master/src/businesslogic/Resource.java) - Ресурсы.
+-   [Resource](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Resource.java) - Ресурсы.
 
 **Роли:**
 
--   [Role](..tree/master/src/businesslogic/Role.java) - абстрактное представление роли.
+-   [Role](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Role.java) - абстрактное представление роли.
 
--   [Manager](..tree/master/src/businesslogic/Manager.java) - Роль менеджера.
+-   [Manager](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Manager.java) - Роль менеджера.
 
 -   [Client](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Client.java) - Роль заказчика
 
--   [Master](..tree/master/src/businesslogic/Master.java) - Роль прораба
+-   [Master](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Master.java) - Роль прораба
 
 Единственный элемент являющийся вспомогательным ErrorMsg - Содержит код
 ошибки и сообщение об ошибке создан специально для обработки ошибок от
@@ -190,7 +190,7 @@ DatabaseManager.
 
 -   StorageInformation - информация о складе.
 
--   Storage - информация о ресурсах на складе и их количество. [StorageMapper](..tree/master/src/database/StorageMapper.java)
+-   Storage - информация о ресурсах на складе и их количество. [StorageMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/database/StorageMapper.java)
 
 -   Resource - информация о ресурсе.
 
