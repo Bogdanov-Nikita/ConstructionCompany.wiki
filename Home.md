@@ -236,7 +236,7 @@ GUI.
 -----------------------------------
 
 Графика была создана при помощи визуального редактора в NetBeans.
-Сервисный слой расположен в классе **BuisnessService**.
+Сервисный слой расположен в классе **[BuisnessService](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/service/BuisnessService.java)**.
 
 ![Окно авторизации](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/auth.png)
 
