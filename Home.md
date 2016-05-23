@@ -225,7 +225,7 @@ DatabaseManager.
 
 **покрытие unit-тестирования (JUnit) слоя источников данных:**
 
-![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/databaseJUnitTest.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/databaseJUnitTest.png)
 
 Не протестированными остались классы содержащие только статические имена
 полей таблиц и названий таблиц в базе данных, а также метод saveArray
