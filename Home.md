@@ -185,7 +185,8 @@ DatabaseManager.
 
 ![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/databaseMapper.png)
 
-**Представление таблиц данных в БД.**\
+**Представление таблиц данных в БД.**
+
 Таблицы:
 
 -   StorageInformation - информация о складе.
