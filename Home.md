@@ -194,22 +194,22 @@ DatabaseManager.
 
 -   Resource - информация о ресурсе.
 
--   Work - информация о работе.[WorkMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/WorkMapper.java)
+-   Work - информация о работе.[WorkMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/database/WorkMapper.java)
 
 -   WorksAndResource - информация о ресурсах и их количестве нужном
     для работы.
 
--   Estimate - информация о списке смет для заказов.[EstimateMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/EstimateMapper.java)
+-   Estimate - информация о списке смет для заказов.[EstimateMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/database/EstimateMapper.java)
 
 -   EstimateWorks - информация о списке работ для смет.
 
--   Order - информация о заказе.[OrderMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/OrderMapper.java)
+-   Order - информация о заказе.[OrderMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/database/OrderMapper.java)
 
--   Manager - информация о менеджерах.[ManagerMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/ManagerMapper.java)
+-   Manager - информация о менеджерах.[ManagerMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/database/ManagerMapper.java)
 
--   Master - информация о прорабах.[MasterMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/MasterMapper.java)
+-   Master - информация о прорабах.[MasterMapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/database/MasterMapper.java)
 
--   Client - информация о заказчиках.[Client Mapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/src/database/Client Mapper.java)
+-   Client - информация о заказчиках.[Client Mapper](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/database/ClientMapper.java)
 
 Дополнительно созданы View для упрощения запросов к данным сущностей
 бизнес логики распределённым между несколькими таблицами (склады,
