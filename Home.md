@@ -221,11 +221,11 @@ DatabaseManager.
 
 -   EstimateView
 
-![](..tree/master/images/database.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/database.png)
 
 **покрытие unit-тестирования (JUnit) слоя источников данных:**
 
-![](..tree/master/images/databaseJUnitTest.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/databaseJUnitTest.png)
 
 Не протестированными остались классы содержащие только статические имена
 полей таблиц и названий таблиц в базе данных, а также метод saveArray
@@ -238,20 +238,20 @@ GUI.
 Графика была создана при помощи визуального редактора в NetBeans.
 Сервисный слой расположен в классе **BuisnessService**.
 
-![Окно авторизации](..tree/master/images/auth.png)
+![Окно авторизации](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/auth.png)
 
-![Графическое представление для роли Менеджера](..tree/master/images/ManagerView.png)
+![Графическое представление для роли Менеджера](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/ManagerView.png)
 
-![Графическое представление для роли Прораба](..tree/master/images/MasterView.png)
+![Графическое представление для роли Прораба](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/MasterView.png)
 
-![Графическое представление для роли Заказчика](..tree/master/images/ClientView.png)
+![Графическое представление для роли Заказчика](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/ClientView.png)
 
 Тестирование графики проводилось полностью при сборке работы всего
 проекта.
 
 **Тестовое покрытие конфигурационного файла:**
 
-![](..tree/master/images/configJUnitTest.png)
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/configJUnitTest.png)
 
 Заключение
 ==========
