@@ -137,7 +137,7 @@ Use - case диаграмма
 
 ![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/bisnesslogic.png)
 
-\
+
 **Сущности объекты с которыми работают роли:**
 
 -   [Order](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Order.java) - Заказ
