@@ -140,25 +140,25 @@ Use - case диаграмма
 \
 **Сущности объекты с которыми работают роли:**
 
--   [Order](../src/businesslogic/Order.java) - Заказ
+-   [Order](..tree/master/src/businesslogic/Order.java) - Заказ
 
 -   [Estimate](../src/businesslogic/Estimate.java) - Смета в заказе
 
--   Storage - Склад содержащий список с ресурсами.
+-   [Storage](..tree/master/src/businesslogic/Storage.java) - Склад содержащий список с ресурсами.
 
--   Work - Работы содержащие список ресурсов
+-   [Work](..tree/master/src/businesslogic/Work.java) - Работы содержащие список ресурсов
 
--   Resource - Ресурсы.
+-   [Resource](..tree/master/src/businesslogic/Resource.java) - Ресурсы.
 
 **Роли:**
 
--   Role - абстрактное представление роли.
+-   [Role](..tree/master/src/businesslogic/Role.java) - абстрактное представление роли.
 
--   Manager - Роль менеджера.
+-   [Manager](..tree/master/src/businesslogic/Manager.java) - Роль менеджера.
 
--   Client - Роль заказчика
+-   [Client](..tree/master/src/businesslogic/Client.java) - Роль заказчика
 
--   Master - Роль прораба
+-   [Master](..tree/master/src/businesslogic/Master.java) - Роль прораба
 
 Единственный элемент являющийся вспомогательным ErrorMsg - Содержит код
 ошибки и сообщение об ошибке создан специально для обработки ошибок от
