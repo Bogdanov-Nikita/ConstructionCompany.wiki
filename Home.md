@@ -190,7 +190,7 @@ DatabaseManager.
 
 -   StorageInformation - информация о складе.
 
--   Storage - информация о ресурсах на складе и их количество. (StorageMapper)[..tree/master/src/database/StorageMapper.java]
+-   Storage - информация о ресурсах на складе и их количество. [StorageMapper](..tree/master/src/database/StorageMapper.java)
 
 -   Resource - информация о ресурсе.
 
