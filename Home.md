@@ -156,7 +156,7 @@ Use - case диаграмма
 
 -   [Manager](..tree/master/src/businesslogic/Manager.java) - Роль менеджера.
 
--   [Client](..tree/master/src/businesslogic/Client.java) - Роль заказчика
+-   [Client](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/businesslogic/Client.java) - Роль заказчика
 
 -   [Master](..tree/master/src/businesslogic/Master.java) - Роль прораба
 
