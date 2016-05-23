@@ -116,17 +116,17 @@
 Use - case диаграмма
 --------------------
 
-![](images/uml_use_case.png)
+![](..tree/master/images/uml_use_case.png)
 
 Статическая модель предметной области (uml диаграмма классов)
 -------------------------------------------------------------
 
-![](images/uml_class_diagram.png)
+![](..tree/master/images/uml_class_diagram.png)
 
 Диаграмма последовательностей
 -----------------------------
 
-![](images/getimage.png)
+![](..tree/master/images/getimage.png)
 
 Слой бизнес-логики
 ------------------
@@ -135,7 +135,7 @@ Use - case диаграмма
 Модель предметной области(Domain Model). Классы бизнес логики
 соответствуют uml диаграмме (рис.2).
 
-![](images/bisnesslogic.png)
+![](..tree/master/images/bisnesslogic.png)
 
 \
 **Сущности объекты с которыми работают роли:**
@@ -166,7 +166,7 @@ Use - case диаграмма
 
 **покрытие unit-тестирования (JUnit) бизнес логики:**
 
-![](images/busnesslogicJUintTest.png)
+![](..tree/master/images/busnesslogicJUintTest.png)
 
 Слой источников данных
 ----------------------
@@ -183,7 +183,7 @@ DatabaseManager.
 некоторые используют внутри Mapper’ы если объекты составные.\
 В качестве хранилища данных выбрана СУБД Firebird.
 
-![](images/databaseMapper.png)
+![](..tree/master/images/databaseMapper.png)
 
 **Представление таблиц данных в БД.**\
 Таблицы:
@@ -219,11 +219,11 @@ DatabaseManager.
 
 -   EstimateView
 
-![](images/database.png)
+![](..tree/master/images/database.png)
 
 **покрытие unit-тестирования (JUnit) слоя источников данных:**
 
-![](images/databaseJUnitTest.png)
+![](..tree/master/images/databaseJUnitTest.png)
 
 Не протестированными остались классы содержащие только статические имена
 полей таблиц и названий таблиц в базе данных, а также метод saveArray
@@ -236,20 +236,20 @@ GUI.
 Графика была создана при помощи визуального редактора в NetBeans.
 Сервисный слой расположен в классе **BuisnessService**.
 
-![Окно авторизации](images/auth.png)
+![Окно авторизации](..tree/master/images/auth.png)
 
-![Графическое представление для роли Менеджера](images/ManagerView.png)
+![Графическое представление для роли Менеджера](..tree/master/images/ManagerView.png)
 
-![Графическое представление для роли Прораба](images/MasterView.png)
+![Графическое представление для роли Прораба](..tree/master/images/MasterView.png)
 
-![Графическое представление для роли Заказчика](images/ClientView.png)
+![Графическое представление для роли Заказчика](..tree/master/images/ClientView.png)
 
 Тестирование графики проводилось полностью при сборке работы всего
 проекта.
 
 **Тестовое покрытие конфигурационного файла:**
 
-![](images/configJUnitTest.png)
+![](..tree/master/images/configJUnitTest.png)
 
 Заключение
 ==========
