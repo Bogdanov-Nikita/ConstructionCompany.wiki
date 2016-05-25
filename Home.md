@@ -252,7 +252,7 @@ GUI.
 
 ![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/html.png)
 
-Также можно получить данные виде json дописать после логина **&json**.
+Также можно получить данные виде json дописать после логина **`&json`**.
 
 Пример для запроса **`localhost:8080/tester3&json`**:
 
