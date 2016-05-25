@@ -246,11 +246,11 @@ GUI.
 [WebService](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/service/WebService.java)
 
 Пример:
-
-В формате HTML:
+данные для получения данных нужно написать get запрос на порт 8080 с указанием логина как пути пример результата запроса __localhost:8080/tester3__ по умолчанию в формате HTML:
 ![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/html.png)
 
-В формате json:
+Также можно получить данные виде json дописать после логина **&json**.
+Пример для запроса __localhost:8080/tester3&json__:
 ![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/json.png)
 
 
