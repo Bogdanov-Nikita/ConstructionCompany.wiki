@@ -239,6 +239,23 @@ GUI.
 Графика была создана при помощи визуального редактора в NetBeans.
 Сервисный слой расположен в классе **[BuisnessService](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/service/BuisnessService.java)**.
 
+Авторизация роли в системе находится в классе:
+[Authorization](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/service/Authorization.java)
+Сервис предоставляющий данные клиента по логину в классе:
+[WebService](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/service/WebService.java)
+
+Пример:
+
+В формате HTML:
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/html.png)
+
+В формате json:
+![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/json.png)
+
+
+Сервис дополняющий данные в графе адреса используя открытый источник из OpenStreetMap:
+[OpenStreetMapAddressVerificator](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/service/OpenStreetMapAddressVerificator.java)
+
 ![Окно авторизации](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/auth.png)
 
 ![Графическое представление для роли Менеджера](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/ManagerView.png)
