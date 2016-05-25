@@ -241,6 +241,7 @@ GUI.
 
 Авторизация роли в системе находится в классе:
 [Authorization](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/service/Authorization.java)
+
 Сервис предоставляющий данные клиента по логину в классе:
 [WebService](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/src/service/WebService.java)
 
