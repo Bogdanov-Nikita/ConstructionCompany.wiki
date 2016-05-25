@@ -248,13 +248,13 @@ GUI.
 Пример:
 данные для получения данных нужно написать get запрос на порт 8080 с указанием логина как пути.
 
-Пример результата запроса `localhost:8080/tester3` по умолчанию в формате HTML:
+Пример результата запроса **`localhost:8080/tester3`** по умолчанию в формате HTML:
 
 ![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/html.png)
 
 Также можно получить данные виде json дописать после логина **&json**.
 
-Пример для запроса `localhost:8080/tester3&json`:
+Пример для запроса **`localhost:8080/tester3&json`**:
 
 ![](https://github.com/Bogdanov-Nikita/ConstructionCompany/blob/master/images/json.png)
 
